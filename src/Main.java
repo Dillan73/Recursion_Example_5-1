@@ -8,8 +8,8 @@ public class Main {
     }
 
     public Main(){
-        //method(1, 0, 0);
-        reverse(3, 3, 3);
+        //method(1, 0, 0); //this runs from 1,0,0 to 3,3,3
+        reverse(3, 3, 3); //this runs from 3,3,3 to 1,0,0
         System.out.println("I got " + count + " total boards.");
     }
 
